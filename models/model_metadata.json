@@ -1,0 +1,56 @@
+{
+  "expense_category_classifier.joblib": {
+    "training_data": "10,000 synthetic labelled transactions",
+    "generated_at": "2026-07-28T17:55:34.781610+00:00",
+    "features": [
+      "description",
+      "merchant"
+    ],
+    "estimator": "TF-IDF + Logistic Regression",
+    "purpose": "Demonstration transaction-category classification"
+  },
+  "monthly_expense_predictor.joblib": {
+    "training_data": "52 monthly observations derived from 10,000 transactions",
+    "generated_at": "2026-07-28T17:55:34.781610+00:00",
+    "features": [
+      "month_index",
+      "income_lag_1",
+      "expense_lag_1"
+    ],
+    "estimator": "Random Forest Regressor",
+    "purpose": "Demonstration next-period expense estimation"
+  },
+  "savings_predictor.joblib": {
+    "training_data": "52 monthly observations derived from 10,000 transactions",
+    "generated_at": "2026-07-28T17:55:34.781610+00:00",
+    "features": [
+      "income_lag_1",
+      "expense_lag_1",
+      "savings_lag_1"
+    ],
+    "estimator": "Random Forest Regressor",
+    "purpose": "Demonstration monthly savings estimation"
+  },
+  "financial_risk_classifier.joblib": {
+    "training_data": "10,000 synthetic rule-assisted risk observations",
+    "generated_at": "2026-07-28T17:55:34.781610+00:00",
+    "features": [
+      "amount",
+      "is_expense",
+      "hour",
+      "balance_after"
+    ],
+    "estimator": "Random Forest Classifier",
+    "purpose": "Educational transaction-risk indication",
+    "label_note": "Rule-assisted synthetic labels; not a fraud determination"
+  },
+  "anomaly_detector.joblib": {
+    "training_data": "9,027 synthetic normal expense observations",
+    "generated_at": "2026-07-28T17:55:34.781610+00:00",
+    "features": [
+      "amount"
+    ],
+    "estimator": "Isolation Forest",
+    "purpose": "Educational statistical outlier detection"
+  }
+}

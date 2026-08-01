@@ -1,0 +1,30 @@
+{
+  "expense_category_classifier.joblib": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0
+  },
+  "monthly_expense_predictor.joblib": {
+    "best_model": "Random Forest Regressor",
+    "mae": 30509.95,
+    "rmse": 36870.63,
+    "test_months": 11
+  },
+  "savings_predictor.joblib": {
+    "mae": 39558.67,
+    "rmse": 46014.99,
+    "test_months": 11
+  },
+  "financial_risk_classifier.joblib": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0
+  },
+  "anomaly_detector.joblib": {
+    "normal_acceptance_rate": 0.9936,
+    "known_outlier_detection_rate": 1.0,
+    "known_outlier_count": 138
+  }
+}
